@@ -1,0 +1,59 @@
+{
+  "id": "smilecraft",
+  "name": {
+    "en": "SMILECRAFT",
+    "ar": "سمايل كرافت"
+  },
+  "wordmark": {
+    "en": "SMILECRAFT",
+    "ar": "سمايل كرافت"
+  },
+  "signature": {
+    "en": "Dental Studio · Beirut",
+    "ar": "عيادة أسنان · بيروت"
+  },
+  "description": {
+    "en": "A modern dental clinic in Mar Mikhael for unhurried, clearly explained care, from first check-ups to complete smile plans.",
+    "ar": "عيادة أسنان حديثة في مار مخايل تقدّم رعاية هادئة ومشروحة بوضوح، من الفحص الأول إلى خطة الابتسامة الكاملة."
+  },
+  "address": {
+    "en": "2nd Floor, Armenia Street, Mar Mikhael, Beirut",
+    "ar": "الطابق الثاني، شارع أرمينيا، مار مخايل، بيروت"
+  },
+  "demo": true,
+  "timezone": "Asia/Beirut",
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "instagram": "",
+    "maps": ""
+  },
+  "hero": {
+    "title": [
+      {
+        "en": "Your smile.",
+        "ar": "ابتسامتك."
+      },
+      {
+        "en": "Our craft.",
+        "ar": "حِرفتنا."
+      }
+    ],
+    "description": {
+      "en": "Calm, modern dentistry in the heart of Beirut. We take the time to listen, explain every option in plain words, and plan care around you.",
+      "ar": "طبّ أسنان حديث وهادئ في قلب بيروت. نأخذ الوقت لنصغي إليك، ونشرح كل خيار بكلمات بسيطة، ونخطّط للعلاج بما يناسبك."
+    },
+    "image": "/images/hero-smile.webp",
+    "alt": {
+      "en": "A woman with a relaxed, natural smile against a light background",
+      "ar": "امرأة بابتسامة طبيعية مرتاحة على خلفية فاتحة"
+    }
+  },
+  "storefront": {
+    "image": "/images/clinic-room.webp",
+    "alt": {
+      "en": "A bright, modern treatment room with a dental chair, desk and daylight windows",
+      "ar": "غرفة علاج حديثة ومضيئة فيها كرسي أسنان ومكتب ونوافذ يدخلها ضوء النهار"
+    }
+  }
+}

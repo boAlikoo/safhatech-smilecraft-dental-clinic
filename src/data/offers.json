@@ -1,0 +1,18 @@
+[
+  {
+    "id": "family-cleaning",
+    "title": {
+      "en": "Family Cleaning Visit",
+      "ar": "زيارة تنظيف عائلية"
+    },
+    "description": {
+      "en": "A routine cleaning visit at a family rate when two or more family members book together.",
+      "ar": "زيارة تنظيف دورية بسعر عائلي عند حجز فردين أو أكثر من العائلة معاً."
+    },
+    "priceCents": 5000,
+    "originalPriceCents": 6000,
+    "serviceId": "cleaning-prevention",
+    "enabled": true,
+    "order": 1
+  }
+]

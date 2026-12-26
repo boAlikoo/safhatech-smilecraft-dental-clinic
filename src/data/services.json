@@ -1,0 +1,192 @@
+[
+  {
+    "id": "general-dentistry",
+    "name": {
+      "en": "General Dentistry",
+      "ar": "طب الأسنان العام"
+    },
+    "description": {
+      "en": "A thorough check-up and an unhurried conversation, so you leave with a clear picture of your oral health.",
+      "ar": "فحص شامل وحديث هادئ، لتخرج بصورة واضحة عن صحة فمك وأسنانك."
+    },
+    "priceCents": 4000,
+    "duration": 45,
+    "category": {
+      "en": "Everyday care",
+      "ar": "الرعاية اليومية"
+    },
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "cleaning-prevention",
+    "name": {
+      "en": "Cleaning & Prevention",
+      "ar": "التنظيف والوقاية"
+    },
+    "description": {
+      "en": "Professional cleaning, polishing and practical advice for keeping teeth and gums healthy at home.",
+      "ar": "تنظيف وتلميع احترافي ونصائح عملية للحفاظ على صحة الأسنان واللثة في المنزل."
+    },
+    "priceCents": 6000,
+    "duration": 45,
+    "category": {
+      "en": "Everyday care",
+      "ar": "الرعاية اليومية"
+    },
+    "enabled": true,
+    "order": 2
+  },
+  {
+    "id": "teeth-whitening",
+    "name": {
+      "en": "Teeth Whitening",
+      "ar": "تبييض الأسنان"
+    },
+    "description": {
+      "en": "In-clinic whitening planned after an assessment of your teeth, with realistic expectations agreed first.",
+      "ar": "تبييض داخل العيادة يُخطَّط له بعد تقييم أسنانك، مع الاتفاق مسبقاً على توقّعات واقعية."
+    },
+    "priceCents": 22000,
+    "duration": 75,
+    "category": {
+      "en": "Cosmetic",
+      "ar": "التجميل"
+    },
+    "enabled": true,
+    "order": 3
+  },
+  {
+    "id": "veneers",
+    "name": {
+      "en": "Veneers",
+      "ar": "القشور التجميلية"
+    },
+    "description": {
+      "en": "Thin, custom-made veneers designed with you to refine shape and shade. Priced per tooth after consultation.",
+      "ar": "قشور رقيقة مصمّمة خصيصاً معك لتحسين الشكل واللون. يُحدَّد السعر لكل سنّ بعد الاستشارة."
+    },
+    "priceCents": 30000,
+    "duration": 60,
+    "category": {
+      "en": "Cosmetic",
+      "ar": "التجميل"
+    },
+    "enabled": true,
+    "order": 4
+  },
+  {
+    "id": "dental-implants",
+    "name": {
+      "en": "Dental Implants",
+      "ar": "زراعة الأسنان"
+    },
+    "description": {
+      "en": "A consultation and imaging review to discuss whether an implant suits you, with a staged plan if it does.",
+      "ar": "استشارة ومراجعة للصور الشعاعية لمناقشة مدى ملاءمة الزراعة لك، مع خطة على مراحل إن كانت مناسبة."
+    },
+    "priceCents": 85000,
+    "duration": 60,
+    "category": {
+      "en": "Restorative",
+      "ar": "الترميم"
+    },
+    "enabled": true,
+    "order": 5
+  },
+  {
+    "id": "orthodontics",
+    "name": {
+      "en": "Orthodontics",
+      "ar": "تقويم الأسنان"
+    },
+    "description": {
+      "en": "Fixed braces for teens and adults, starting with records and a clear explanation of each stage.",
+      "ar": "تقويم ثابت للمراهقين والبالغين، يبدأ بأخذ السجلات وشرح واضح لكل مرحلة."
+    },
+    "priceCents": 120000,
+    "duration": 45,
+    "category": {
+      "en": "Orthodontics",
+      "ar": "التقويم"
+    },
+    "enabled": true,
+    "order": 6
+  },
+  {
+    "id": "clear-aligners",
+    "name": {
+      "en": "Clear Aligners",
+      "ar": "المصفّفات الشفافة"
+    },
+    "description": {
+      "en": "Removable clear aligners for suitable cases, with a digital preview of the planned tooth movement.",
+      "ar": "مصفّفات شفافة قابلة للنزع للحالات المناسبة، مع معاينة رقمية لحركة الأسنان المخطّط لها."
+    },
+    "priceCents": 150000,
+    "duration": 45,
+    "category": {
+      "en": "Orthodontics",
+      "ar": "التقويم"
+    },
+    "enabled": true,
+    "order": 7
+  },
+  {
+    "id": "root-canal",
+    "name": {
+      "en": "Root Canal Treatment",
+      "ar": "علاج العصب"
+    },
+    "description": {
+      "en": "Careful treatment for an inflamed or infected tooth, paced calmly and explained step by step.",
+      "ar": "علاج دقيق لسنّ ملتهب أو مصاب، بإيقاع هادئ وشرح خطوة بخطوة."
+    },
+    "priceCents": 18000,
+    "duration": 90,
+    "category": {
+      "en": "Restorative",
+      "ar": "الترميم"
+    },
+    "enabled": true,
+    "order": 8
+  },
+  {
+    "id": "pediatric-dentistry",
+    "name": {
+      "en": "Pediatric Dentistry",
+      "ar": "طب أسنان الأطفال"
+    },
+    "description": {
+      "en": "Gentle, playful visits that help children feel at ease, with simple advice for parents.",
+      "ar": "زيارات لطيفة ومرحة تساعد الأطفال على الشعور بالراحة، مع نصائح بسيطة للأهل."
+    },
+    "priceCents": 3500,
+    "duration": 30,
+    "category": {
+      "en": "Everyday care",
+      "ar": "الرعاية اليومية"
+    },
+    "enabled": true,
+    "order": 9
+  },
+  {
+    "id": "cosmetic-dentistry",
+    "name": {
+      "en": "Cosmetic Dentistry",
+      "ar": "طب الأسنان التجميلي"
+    },
+    "description": {
+      "en": "A smile-design consultation that brings bonding, contouring and shade options together into one plan.",
+      "ar": "استشارة لتصميم الابتسامة تجمع خيارات الترميم التجميلي وتحسين الشكل واللون في خطة واحدة."
+    },
+    "priceCents": 5000,
+    "duration": 60,
+    "category": {
+      "en": "Cosmetic",
+      "ar": "التجميل"
+    },
+    "enabled": true,
+    "order": 10
+  }
+]

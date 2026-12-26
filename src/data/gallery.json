@@ -1,0 +1,98 @@
+[
+  {
+    "id": "treatment-room",
+    "image": "/images/gallery-treatment-room.webp",
+    "alt": {
+      "en": "A modern treatment room with a dental chair beside a bright window",
+      "ar": "غرفة علاج حديثة فيها كرسي أسنان بجانب نافذة مضيئة"
+    },
+    "caption": {
+      "en": "Treatment room",
+      "ar": "غرفة العلاج"
+    }
+  },
+  {
+    "id": "child-smile",
+    "image": "/images/gallery-child-smile.webp",
+    "alt": {
+      "en": "A smiling girl sitting comfortably in a blue dental chair",
+      "ar": "طفلة مبتسمة تجلس بارتياح على كرسي أسنان أزرق"
+    },
+    "caption": {
+      "en": "Little visitors",
+      "ar": "زوّار صغار"
+    }
+  },
+  {
+    "id": "light",
+    "image": "/images/gallery-light.webp",
+    "alt": {
+      "en": "A dental operating light and handpieces in a calm white room",
+      "ar": "إضاءة طبية وأدوات أسنان في غرفة بيضاء هادئة"
+    },
+    "caption": {
+      "en": "Light and detail",
+      "ar": "الضوء والتفاصيل"
+    }
+  },
+  {
+    "id": "consultation",
+    "image": "/images/gallery-consultation.webp",
+    "alt": {
+      "en": "A dentist showing a dental model to a patient during a consultation",
+      "ar": "طبيب يعرض نموذج أسنان على مريض خلال الاستشارة"
+    },
+    "caption": {
+      "en": "Talking it through",
+      "ar": "نشرح قبل أن نبدأ"
+    }
+  },
+  {
+    "id": "aligners",
+    "image": "/images/gallery-aligners.webp",
+    "alt": {
+      "en": "A smiling young woman holding clear aligners and their case",
+      "ar": "شابة مبتسمة تحمل مصفّفات شفافة وعلبتها"
+    },
+    "caption": {
+      "en": "Clear aligners",
+      "ar": "المصفّفات الشفافة"
+    }
+  },
+  {
+    "id": "instruments",
+    "image": "/images/gallery-instruments.webp",
+    "alt": {
+      "en": "Neatly arranged dental instruments on a clean unit",
+      "ar": "أدوات أسنان مرتّبة على وحدة علاج نظيفة"
+    },
+    "caption": {
+      "en": "Prepared for every visit",
+      "ar": "جاهزون لكل زيارة"
+    }
+  },
+  {
+    "id": "kids-visit",
+    "image": "/images/gallery-kids-visit.webp",
+    "alt": {
+      "en": "A dentist sitting beside a smiling child in a treatment room",
+      "ar": "طبيبة تجلس بجانب طفلة مبتسمة في غرفة العلاج"
+    },
+    "caption": {
+      "en": "Unhurried visits",
+      "ar": "زيارات بلا عجلة"
+    }
+  },
+  {
+    "id": "brushing",
+    "image": "/images/gallery-brushing.webp",
+    "alt": {
+      "en": "A smiling woman brushing her teeth in front of a mirror",
+      "ar": "امرأة مبتسمة تنظّف أسنانها أمام المرآة"
+    },
+    "caption": {
+      "en": "Care at home",
+      "ar": "العناية في المنزل"
+    }
+  }
+]

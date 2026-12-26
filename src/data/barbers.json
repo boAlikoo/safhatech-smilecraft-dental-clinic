@@ -1,0 +1,42 @@
+[
+  {
+    "id": "layla",
+    "name": {
+      "en": "Dr. Layla Haddad",
+      "ar": "د. ليلى حداد"
+    },
+    "role": {
+      "en": "Dentist · DDS",
+      "ar": "طبيبة أسنان · دكتوراه في جراحة الأسنان"
+    },
+    "description": {
+      "en": "Dr. Layla holds a Doctor of Dental Surgery degree with postgraduate training in cosmetic and implant dentistry. She sees every patient herself, from a child's first check-up to a complete smile plan, and likes to show every option before anything begins.",
+      "ar": "تحمل د. ليلى شهادة الدكتوراه في جراحة الأسنان، مع تدريب متقدّم في تجميل الأسنان وزراعتها. تستقبل كل مريض بنفسها، من أول فحص للطفل حتى خطة الابتسامة الكاملة، وتحبّ أن تعرض كل الخيارات قبل البدء بأي خطوة."
+    },
+    "portrait": "/images/dr-layla.webp",
+    "specialties": [
+      {
+        "en": "Smile design",
+        "ar": "تصميم الابتسامة"
+      },
+      {
+        "en": "Implants",
+        "ar": "الزراعة"
+      },
+      {
+        "en": "Root canal care",
+        "ar": "علاج العصب"
+      },
+      {
+        "en": "Clear aligners",
+        "ar": "المصفّفات الشفافة"
+      },
+      {
+        "en": "Children's dentistry",
+        "ar": "طب أسنان الأطفال"
+      }
+    ],
+    "enabled": true,
+    "order": 1
+  }
+]
